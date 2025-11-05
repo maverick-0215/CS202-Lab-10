@@ -1,0 +1,14 @@
+C:\Users\Eshwar\source\repos\C#1\bin\Debug\net10.0\C#1.exe
+C:\Users\Eshwar\source\repos\C#1\bin\Debug\net10.0\C#1.deps.json
+C:\Users\Eshwar\source\repos\C#1\bin\Debug\net10.0\C#1.runtimeconfig.json
+C:\Users\Eshwar\source\repos\C#1\bin\Debug\net10.0\C#1.dll
+C:\Users\Eshwar\source\repos\C#1\bin\Debug\net10.0\C#1.pdb
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.AssemblyInfoInputs.cache
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.AssemblyInfo.cs
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.csproj.CoreCompileInputs.cache
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.dll
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\refint\C#1.dll
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.pdb
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\C#1.genruntimeconfig.cache
+C:\Users\Eshwar\source\repos\C#1\obj\Debug\net10.0\ref\C#1.dll
